@@ -37,6 +37,33 @@ all enemy towers.
 - UI・メッセージ表示 (UI Management)
 - パーティクルエフェクト (Particle Effects)
 ## クラス設計・プログラム構成 | C++ Architecture
+### クラス構成図 | Architecture Diagram
+
+```mermaid
+graph TD
+    Tank[ATank] -->|Inherits| BasePawn[ABasePawn]
+    Tower[ATower] -->|Inherits| BasePawn
+
+    Tank -->|Fire| Projectile[AProjectile]
+    Tower -->|Fire| Projectile
+
+    Projectile -->|Damage Event| Health[UHealthcomp]
+
+    Health -->|ActorDied| GameMode[ABattleBlasterGameMode]
+
+    GameMode -->|Level Control| GameInstance[UBattleBlasterGameInstance]
+
+    GameMode -->|UI Update| ScreenMessage[UScreenMessage]
+
+    style BasePawn fill:#374151,color:#fff
+    style Tank fill:#2563eb,color:#fff
+    style Tower fill:#b45309,color:#fff
+    style Projectile fill:#7c3aed,color:#fff
+    style Health fill:#dc2626,color:#fff
+    style GameMode fill:#15803d,color:#fff
+    style GameInstance fill:#374151,color:#fff
+    style ScreenMessage fill:#374151,color:#fff
+```
 
 各クラスの役割を分け、継承やコンポーネントを活用した
 ゲームシステムを構築しました。
@@ -77,6 +104,13 @@ Unreal Engineでのゲーム開発への理解を深めました。
 学習用教材をベースに制作し、
 C++によるゲームシステムの実装を学びました。
 
+### 学習内容・制作経験
+
+学習用教材をベースに、Unreal Engine 5とC++を使用したゲーム制作に取り組みました。
+
+制作を通して、クラスの継承、コンポーネント設計、敵の攻撃処理、ダメージ処理、ゲームの進行管理などについて学びました。
+
+また、コンパイルエラーや実行時の問題を調査・修正し、デバッグや問題解決の経験を積みました。
 
 ## ポートフォリオ | Portfolio
 
