@@ -36,6 +36,35 @@ all enemy towers.
 - ゲームの勝敗判定 (Win/Lose Conditions)
 - UI・メッセージ表示 (UI Management)
 - パーティクルエフェクト (Particle Effects)
+## クラス設計・プログラム構成 | C++ Architecture
+
+各クラスの役割を分け、継承やコンポーネントを活用した
+ゲームシステムを構築しました。
+
+| クラス名 | 主な役割 |
+|---|---|
+| ABasePawn | 戦車と敵タワーの共通処理・射撃・砲塔の回転 |
+| ATank | プレイヤー操作・移動・旋回・カメラ制御 |
+| ATower | 敵の距離判定・自動照準・自動攻撃 |
+| AProjectile | 弾丸の移動・当たり判定・ダメージ処理 |
+| UHealthcomp | HP管理・ダメージイベント・死亡通知 |
+| ABattleBlasterGameMode | カウントダウン・勝敗判定・敵の数の管理 |
+| UBattleBlasterGameInstance | レベル遷移・リスタート処理 |
+| UScreenMessage | ゲーム内メッセージの表示・更新 |
+
+### 活用したプログラミング技術
+
+- クラスの継承 (Inheritance)
+- ポリモーフィズム (Polymorphism)
+- コンポーネント設計 (Component-based Design)
+- イベント処理 (Event Handling)
+- タイマー処理 (Timer Management)
+- キャスト処理 (Casting)
+- C++とBlueprintの連携
+
+### ソースコード | Source Code
+
+[View C++ Source Code](./Source/BattleBlaster)
 
 ## 工夫した点 | Technical Highlights
 
