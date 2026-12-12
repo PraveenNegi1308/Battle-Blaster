@@ -1,5 +1,6 @@
 # Battle-Blaster
 3D tank shooting game developed using Unreal Engine 5 and C++.
+
 <img width="1092" height="470" alt="BB Level1" src="https://github.com/user-attachments/assets/8420e8ca-d69d-430c-ba20-37590cba5ce1" />
 ## ゲーム概要 | Game Overview
 
@@ -95,9 +96,6 @@ C++を使用してゲームシステムを実装し、
 Blueprintと組み合わせることで、
 Unreal Engineでのゲーム開発への理解を深めました。
 
-## ゲーム画面 | Screenshots
-<img width="1015" height="462" alt="BB level2" src="https://github.com/user-attachments/assets/fc29a27b-9804-4e34-bfa7-8414f3507589" />
-<img width="1086" height="476" alt="BB level3" src="https://github.com/user-attachments/assets/5221a257-884d-45dd-900c-36bb4dd792c7" />
 ## 制作について | Development
 
 学習用教材をベースに制作し、
@@ -110,6 +108,10 @@ C++によるゲームシステムの実装を学びました。
 制作を通して、クラスの継承、コンポーネント設計、敵の攻撃処理、ダメージ処理、ゲームの進行管理などについて学びました。
 
 また、コンパイルエラーや実行時の問題を調査・修正し、デバッグや問題解決の経験を積みました。
+
+## ゲーム画面 | Screenshots
+<img width="1015" height="462" alt="BB level2" src="https://github.com/user-attachments/assets/fc29a27b-9804-4e34-bfa7-8414f3507589" />
+<img width="1086" height="476" alt="BB level3" src="https://github.com/user-attachments/assets/5221a257-884d-45dd-900c-36bb4dd792c7" />
 
 ## ポートフォリオ | Portfolio
 
