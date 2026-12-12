@@ -38,8 +38,8 @@ all enemy towers.
 
 ```mermaid
 graph TD
-    Tank[ATank] -->|Inherits| BasePawn[ABasePawn]
-    Tower[ATower] -->|Inherits| BasePawn
+   BasePawn <|-- Tank
+BasePawn <|-- Tower
 
     Tank -->|Fire| Projectile[AProjectile]
     Tower -->|Fire| Projectile
